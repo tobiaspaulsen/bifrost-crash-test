@@ -1,6 +1,6 @@
 const http = require("node:http");
 
-const version = 1;
+const version = 2;
 
 http
   .createServer((req, res) => {
