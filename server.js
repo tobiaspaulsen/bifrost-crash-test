@@ -1,6 +1,8 @@
 const http = require("node:http");
 
-const version = 2;
+const version = 3;
+
+throw new Error(`Version ${version} crashes on start`);
 
 http
   .createServer((req, res) => {
