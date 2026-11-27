@@ -3,5 +3,8 @@
   "private": true,
   "scripts": {
     "start": "node server.js"
+  },
+  "dependencies": {
+    "bifrost-package-that-does-not-exist": "1.0.0"
   }
 }
